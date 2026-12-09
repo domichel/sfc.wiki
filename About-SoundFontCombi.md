@@ -27,7 +27,7 @@ software or hardware (sound card or hardware arranger) and featuring 2 MIDI inpu
 * Port. Time 0 to 127
 * MSB Bank 0 to 128
 * LSB Bank 0 to 128
-* Program Instrument selection in the soundfont
+* Program Instrument selection in the soundfont (MIDI program change events)
 * Balance
 * P Pitch Bend
 * M Modulation
@@ -59,3 +59,15 @@ You can also advantageously create your own soundfont from different sources wit
 and limit themselves to only interesting and possibly higher quality instruments.
 
 The soundfont may very well contain only a few instruments provided that the structure of the General Midi standard is respected (especially numbering).
+
+## How it works?
+
+### !! SoundFontCombi does not produce any sound !!
+
+SoundFontCombi only connects ALSA sequencer clients, these connections are stored in your configuration file (~/.sfc).
+
+Each time you start SoundFontCombi, hi try to connect to your devices. That's the reason why you need to start your "virtual" devices before to start SoundFontCombi. At this point, you can play a "note" in your input devices (Midi Keyboard, vkeybd ..) and SoundFontCombi send this note to what Output devices you want, and you can change the sound program, volume, pan, reverb ....for each channel of each output device. Then you can ear up to eight different sounds each time you play a "note", and you can store that in a easy way.
+
+You don't need six output devices, to do that, the virtual wave-table devices like Timidity, Fluidsynth, or not virtual like SBlive, Audigy ... can reproduce different sounds for each midi channel, and with only one of this devices you can design you own sounds. This devices use SoundFont files (*.sf2) to generate the sound, and that's the reason for the name of this program (SoundFontCombi).
+
+But in fact what does SoundFontCombi is convert your "poor" keyboard in a professional master keyboard. 
