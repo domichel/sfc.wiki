@@ -37,3 +37,25 @@ software or hardware (sound card or hardware arranger) and featuring 2 MIDI inpu
 * Channel volume potentiometer
 
 ![sfc diagram](https://github.com/domichel/sfc/blob/main/Addons/sfc2.png)
+
+In standard use, one or two keyboards, split or not, can be used with a single MIDI synthesizer output.
+
+In advanced use, you can use several synths in outputs (qsynth in multiple instances, for example)
+and redirect at will to all entry and exit ports.
+
+Once the configuration is fixed, the various connections are automatic,
+Don't forget to save and relaunch sfc every time you change the configuration.
+
+The bank system allows loading one configuration from 44 possible per bank with a single click.
+
+A small notes area, for example, provides details about the current configuration.
+This can compensate for the fact that instrument names are not displayed by the program.
+
+## About soundfonts:
+
+Of course, you can use GM soundfonts downloadable from the internet and available as is.
+
+You can also advantageously create your own soundfont from different sources with swami or polyphone
+and limit themselves to only interesting and possibly higher quality instruments.
+
+The soundfont may very well contain only a few instruments provided that the structure of the General Midi standard is respected (especially numbering).
