@@ -36,4 +36,4 @@ software or hardware (sound card or hardware arranger) and featuring 2 MIDI inpu
 * I1, I2 Selection of input port(s)
 * Channel volume potentiometer
 
-[sfc diagram](https://github.com/domichel/sfc/blob/main/Addons/sfc2.png)
+![sfc diagram](https://github.com/domichel/sfc/blob/main/Addons/sfc2.png)
